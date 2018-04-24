@@ -1,4 +1,4 @@
-# Regular reconstruction, registration and scatter correction
+## Regular reconstruction, registration and scatter correction
 The following list will guide you through how to do a complete CB scatter correction.
 
 1. `open` the directory containing the projection data, i.e. *.hnd, *.xim, *.xvi
