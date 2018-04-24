@@ -1,4 +1,4 @@
-# Welcome to the cbctrecon wiki!
+# Welcome to the CbctRecon wiki!
 
 ## Installation
 ### Using installer (Windows only)
