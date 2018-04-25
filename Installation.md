@@ -2,7 +2,9 @@
 
 ## Installation
 ### Using installer (Windows only)
-The first version of a ".msi" installer will soon be released.
+The first version of a ".msi" installer ([Download link](https://github.com/agravgaard/cbctrecon/releases/download/1.2.2/CbctRecon-1.2.2-win64.msi)) has been [released](https://github.com/agravgaard/cbctrecon/releases/tag/1.2.2).
+Requirements and important notes are given on [the release page](https://github.com/agravgaard/cbctrecon/releases/tag/1.2.2).
+Please install on a path were the user has write permissions, i.e. **NOT** `C:/Program Files/`.
 
 ### Compiling from source (Recommended)
 Refer to [README.md](https://github.com/agravgaard/cbctrecon/blob/master/README.md) for requirements
