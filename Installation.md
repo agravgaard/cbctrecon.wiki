@@ -11,7 +11,7 @@ Refer to [README.md](https://github.com/agravgaard/cbctrecon/blob/master/README.
 The build system CMake use the "Superbuild", like Slicer 3D, which means it will automatically download and and configure open source dependencies. A few binary requirements must be downloaded first.
 
 1. Configure the project using CMake, a few tips is given in [README.md](https://github.com/agravgaard/cbctrecon/blob/master/README.md)
-2. Set the `USE_*` flags for what you want (`USE_OPENCL` and `USE_CLFFT` are experimental and full of bugs, OpenCL is still used anyway)
+2. Set the `USE_*` flags for what you want (Ignore `USE_OPENCL` and `USE_CLFFT`, they are experimental and full of bugs, OpenCL is still used anyway)
 3. Set `CMAKE_INSTALL_PREFIX` to a directory that does not require admin permissions.
 4. It's recommended to disable BUILD_TESTING to improve compile times significantly.
 5. If you want to use CPack to create a ".msi", set `BUILD_SHARED_LIBS=ON` and make sure you have WiX installed.
