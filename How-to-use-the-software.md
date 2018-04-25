@@ -17,4 +17,4 @@ The following list will guide you through how to do a complete CB scatter correc
 14. If you are happy, you can export the files from the `file` menu. Otherwise, press `ReLoad Proj.`, change some settings, make sure **Moving Image** is `DEFORMED_CT_FINAL`, and try again.
 
 ## Other features/settings
-There are a lot of features and settings in the program. I recommend loading some data and then just clicking on everything, play around, see what happens. In most cases the standard output will explain what happened or what didn't.
+There are a lot of features and settings in the program. I recommend loading some data and then just clicking on everything, play around, see what happens. In most cases the [standard output](https://en.wikipedia.org/wiki/Standard_streams#Standard_output_(stdout)) will explain what happened or what didn't.
